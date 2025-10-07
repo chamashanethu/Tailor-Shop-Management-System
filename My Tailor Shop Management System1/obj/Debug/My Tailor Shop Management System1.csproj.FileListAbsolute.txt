@@ -1,0 +1,60 @@
+C:\Users\acer\source\repos\My Tailor Shop Management System1\My Tailor Shop Management System1\bin\Debug\My Tailor Shop Management System1.exe.config
+C:\Users\acer\source\repos\My Tailor Shop Management System1\My Tailor Shop Management System1\bin\Debug\My Tailor Shop Management System1.exe
+C:\Users\acer\source\repos\My Tailor Shop Management System1\My Tailor Shop Management System1\bin\Debug\My Tailor Shop Management System1.pdb
+C:\Users\acer\source\repos\My Tailor Shop Management System1\My Tailor Shop Management System1\obj\Debug\My Tailor Shop Management System1.csproj.AssemblyReference.cache
+C:\Users\acer\source\repos\My Tailor Shop Management System1\My Tailor Shop Management System1\obj\Debug\My_Tailor_Shop_Management_System1.Form1.resources
+C:\Users\acer\source\repos\My Tailor Shop Management System1\My Tailor Shop Management System1\obj\Debug\My_Tailor_Shop_Management_System1.Form2.resources
+C:\Users\acer\source\repos\My Tailor Shop Management System1\My Tailor Shop Management System1\obj\Debug\My_Tailor_Shop_Management_System1.Properties.Resources.resources
+C:\Users\acer\source\repos\My Tailor Shop Management System1\My Tailor Shop Management System1\obj\Debug\My Tailor Shop Management System1.csproj.GenerateResource.cache
+C:\Users\acer\source\repos\My Tailor Shop Management System1\My Tailor Shop Management System1\obj\Debug\My Tailor Shop Management System1.csproj.CoreCompileInputs.cache
+C:\Users\acer\source\repos\My Tailor Shop Management System1\My Tailor Shop Management System1\obj\Debug\My Tailor Shop Management System1.exe
+C:\Users\acer\source\repos\My Tailor Shop Management System1\My Tailor Shop Management System1\obj\Debug\My Tailor Shop Management System1.pdb
+C:\Users\acer\source\repos\My Tailor Shop Management System1\My Tailor Shop Management System1\obj\Debug\My_Tailor_Shop_Management_System1.Customers.resources
+C:\Users\acer\source\repos\My Tailor Shop Management System1\My Tailor Shop Management System1\obj\Debug\My_Tailor_Shop_Management_System1.Employee.resources
+C:\Users\acer\source\repos\My Tailor Shop Management System1\My Tailor Shop Management System1\obj\Debug\My_Tailor_Shop_Management_System1.Orders.resources
+C:\Users\acer\source\repos\My Tailor Shop Management System1\My Tailor Shop Management System1\obj\Debug\My_Tailor_Shop_Management_System1.AdminLogin.resources
+G:\My Tailor Shop Management System1\My Tailor Shop Management System1\bin\Debug\My Tailor Shop Management System1.exe.config
+G:\My Tailor Shop Management System1\My Tailor Shop Management System1\bin\Debug\My Tailor Shop Management System1.exe
+G:\My Tailor Shop Management System1\My Tailor Shop Management System1\bin\Debug\My Tailor Shop Management System1.pdb
+G:\My Tailor Shop Management System1\My Tailor Shop Management System1\obj\Debug\My Tailor Shop Management System1.csprojAssemblyReference.cache
+G:\My Tailor Shop Management System1\My Tailor Shop Management System1\obj\Debug\My_Tailor_Shop_Management_System1.AdminLogin.resources
+G:\My Tailor Shop Management System1\My Tailor Shop Management System1\obj\Debug\My_Tailor_Shop_Management_System1.Customers.resources
+G:\My Tailor Shop Management System1\My Tailor Shop Management System1\obj\Debug\My_Tailor_Shop_Management_System1.Employee.resources
+G:\My Tailor Shop Management System1\My Tailor Shop Management System1\obj\Debug\My_Tailor_Shop_Management_System1.Form1.resources
+G:\My Tailor Shop Management System1\My Tailor Shop Management System1\obj\Debug\My_Tailor_Shop_Management_System1.Form2.resources
+G:\My Tailor Shop Management System1\My Tailor Shop Management System1\obj\Debug\My_Tailor_Shop_Management_System1.Orders.resources
+G:\My Tailor Shop Management System1\My Tailor Shop Management System1\obj\Debug\My_Tailor_Shop_Management_System1.Properties.Resources.resources
+G:\My Tailor Shop Management System1\My Tailor Shop Management System1\obj\Debug\My Tailor Shop Management System1.csproj.GenerateResource.cache
+G:\My Tailor Shop Management System1\My Tailor Shop Management System1\obj\Debug\My Tailor Shop Management System1.csproj.CoreCompileInputs.cache
+G:\My Tailor Shop Management System1\My Tailor Shop Management System1\obj\Debug\My Tailor Shop Management System1.exe
+G:\My Tailor Shop Management System1\My Tailor Shop Management System1\obj\Debug\My Tailor Shop Management System1.pdb
+C:\Users\Acer\Desktop\My Tailor Shop Management System1\My Tailor Shop Management System1\bin\Debug\My Tailor Shop Management System1.exe.config
+C:\Users\Acer\Desktop\My Tailor Shop Management System1\My Tailor Shop Management System1\bin\Debug\My Tailor Shop Management System1.exe
+C:\Users\Acer\Desktop\My Tailor Shop Management System1\My Tailor Shop Management System1\bin\Debug\My Tailor Shop Management System1.pdb
+C:\Users\Acer\Desktop\My Tailor Shop Management System1\My Tailor Shop Management System1\obj\Debug\My Tailor Shop Management System1.csprojAssemblyReference.cache
+C:\Users\Acer\Desktop\My Tailor Shop Management System1\My Tailor Shop Management System1\obj\Debug\My_Tailor_Shop_Management_System1.AdminLogin.resources
+C:\Users\Acer\Desktop\My Tailor Shop Management System1\My Tailor Shop Management System1\obj\Debug\My_Tailor_Shop_Management_System1.Customers.resources
+C:\Users\Acer\Desktop\My Tailor Shop Management System1\My Tailor Shop Management System1\obj\Debug\My_Tailor_Shop_Management_System1.Employee.resources
+C:\Users\Acer\Desktop\My Tailor Shop Management System1\My Tailor Shop Management System1\obj\Debug\My_Tailor_Shop_Management_System1.Form1.resources
+C:\Users\Acer\Desktop\My Tailor Shop Management System1\My Tailor Shop Management System1\obj\Debug\My_Tailor_Shop_Management_System1.Form2.resources
+C:\Users\Acer\Desktop\My Tailor Shop Management System1\My Tailor Shop Management System1\obj\Debug\My_Tailor_Shop_Management_System1.Orders.resources
+C:\Users\Acer\Desktop\My Tailor Shop Management System1\My Tailor Shop Management System1\obj\Debug\My_Tailor_Shop_Management_System1.Properties.Resources.resources
+C:\Users\Acer\Desktop\My Tailor Shop Management System1\My Tailor Shop Management System1\obj\Debug\My Tailor Shop Management System1.csproj.GenerateResource.cache
+C:\Users\Acer\Desktop\My Tailor Shop Management System1\My Tailor Shop Management System1\obj\Debug\My Tailor Shop Management System1.csproj.CoreCompileInputs.cache
+C:\Users\Acer\Desktop\My Tailor Shop Management System1\My Tailor Shop Management System1\obj\Debug\My Tailor Shop Management System1.exe
+C:\Users\Acer\Desktop\My Tailor Shop Management System1\My Tailor Shop Management System1\obj\Debug\My Tailor Shop Management System1.pdb
+D:\My Tailor Shop Management System1\My Tailor Shop Management System1\bin\Debug\My Tailor Shop Management System1.exe.config
+D:\My Tailor Shop Management System1\My Tailor Shop Management System1\bin\Debug\My Tailor Shop Management System1.exe
+D:\My Tailor Shop Management System1\My Tailor Shop Management System1\bin\Debug\My Tailor Shop Management System1.pdb
+D:\My Tailor Shop Management System1\My Tailor Shop Management System1\obj\Debug\My_Tailor_Shop_Management_System1.AdminLogin.resources
+D:\My Tailor Shop Management System1\My Tailor Shop Management System1\obj\Debug\My_Tailor_Shop_Management_System1.Customers.resources
+D:\My Tailor Shop Management System1\My Tailor Shop Management System1\obj\Debug\My_Tailor_Shop_Management_System1.Employee.resources
+D:\My Tailor Shop Management System1\My Tailor Shop Management System1\obj\Debug\My_Tailor_Shop_Management_System1.Form1.resources
+D:\My Tailor Shop Management System1\My Tailor Shop Management System1\obj\Debug\My_Tailor_Shop_Management_System1.Form2.resources
+D:\My Tailor Shop Management System1\My Tailor Shop Management System1\obj\Debug\My_Tailor_Shop_Management_System1.Orders.resources
+D:\My Tailor Shop Management System1\My Tailor Shop Management System1\obj\Debug\My_Tailor_Shop_Management_System1.Properties.Resources.resources
+D:\My Tailor Shop Management System1\My Tailor Shop Management System1\obj\Debug\My Tailor Shop Management System1.csproj.GenerateResource.cache
+D:\My Tailor Shop Management System1\My Tailor Shop Management System1\obj\Debug\My Tailor Shop Management System1.csproj.CoreCompileInputs.cache
+D:\My Tailor Shop Management System1\My Tailor Shop Management System1\obj\Debug\My Tailor Shop Management System1.exe
+D:\My Tailor Shop Management System1\My Tailor Shop Management System1\obj\Debug\My Tailor Shop Management System1.pdb
+D:\My Tailor Shop Management System1\My Tailor Shop Management System1\obj\Debug\My Tailor Shop Management System1.csproj.AssemblyReference.cache
